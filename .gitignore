@@ -4,5 +4,9 @@
 *.mod.c
 *.o
 *.ko
+*.o.d
+.*.o.d
 **/Module.symvers
 **/modules.order
+__pycache__/
+*.pyc

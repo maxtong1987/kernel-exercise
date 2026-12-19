@@ -11,9 +11,9 @@
 </body>
 <script>
     document.getElementById("favcolor").addEventListener('change', (e) => {
-        let color = e.target.value.replace("#", "0x")
-        document.getElementById("debug").innerHTML = color;
-        fetch('http://raspberrypi.local:8080/color?color=' + color);
+        let color = e.target.value.replace("#", "0x");
+        document.getElementById("debug").textContent = color;
+        fetch('/color?color=' + encodeURIComponent(color));
     });
 </script>
 
