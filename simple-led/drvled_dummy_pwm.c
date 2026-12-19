@@ -122,5 +122,5 @@ static struct platform_driver fake_pwm_driver = {
 module_platform_driver(fake_pwm_driver);
 
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("Max Tong <maxtong198776@gmail.com>");
+MODULE_AUTHOR("Max Tong");
 MODULE_VERSION("1.0");
